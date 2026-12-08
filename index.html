@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Corvane Careers – Jobs and Applications</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E💼%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#jobs">Skip to job listings</a>
+<header><div class="logo">Corv<i>a</i>ne</div><nav aria-label="Main"><a href="#jobs">Open roles</a><a href="#apps">My applications</a></nav></header>
+
+<div class="hero">
+  <h1>Build the next chapter of your career with us.</h1>
+  <p>Browse open roles, read the details, and apply in a few minutes. We reply to every application.</p>
+  <div class="sr"><label class="vh" for="q">Search jobs</label><input id="q" type="search" placeholder="Search by job title or skill"></div>
+</div>
+
+<main id="jobs">
+  <aside aria-label="Job filters">
+    <label for="dp">Department</label><select id="dp"></select>
+    <label for="lc">Location</label><select id="lc"></select>
+    <label for="lv">Experience level</label><select id="lv"><option>All</option><option>Entry</option><option>Mid</option><option>Senior</option></select>
+    <fieldset><legend>Job type</legend><div id="tp"></div></fieldset>
+    <label class="chk"><input type="checkbox" id="rm"> Remote only</label>
+    <button class="btn alt" id="clr" style="width:100%;margin-top:12px">Clear filters</button>
+  </aside>
+  <section aria-labelledby="ct">
+    <div class="top"><h2 id="ct" style="font-size:1.1rem"></h2><div><label for="so" style="font-size:.88rem">Sort </label><select id="so" style="width:auto"><option value="new">Newest first</option><option value="sal">Highest salary</option><option value="az">Title A to Z</option></select></div></div>
+    <div class="list" id="list"></div>
+  </section>
+</main>
+
+<section id="apps" aria-labelledby="ah"><h2 id="ah" style="font-family:Georgia,serif">My applications</h2><div id="al"><p class="hint" style="margin-top:8px">You have not applied yet. Your applications and their status will show here.</p></div></section>
+
+<div id="live" class="vh" aria-live="polite" role="status"></div>
+<dialog id="dlg" aria-labelledby="mt"><div class="mh"><h2 id="mt">Apply</h2><button class="x" id="cl" aria-label="Close dialog">&times;</button></div><div class="mb" id="mb"></div></dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
